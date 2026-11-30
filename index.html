@@ -5,17 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yoga Dwi Pamungkas | Portofolio</title>
 <meta name="description" content="Portofolio Yoga Dwi Pamungkas, lulusan S1 Teknik Informatika Universitas Budi Luhur. Sistem analisis sentimen dan text mining berbasis web.">
-<meta name="theme-color" content="#0e7c70">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Yoga Dwi Pamungkas | Portofolio">
+<meta property="og:description" content="Lulusan S1 Teknik Informatika. Sistem analisis sentimen dan text mining berbasis web dengan Python, PHP, MySQL, dan Tailwind CSS.">
+<meta name="theme-color" content="#1f4e79">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231f4e79'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' text-anchor='middle' fill='white'%3EYP%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 <script src="script.js"></script>
 </head>
 <body>
+<a class="skip" href="#utama">Lewati ke konten utama</a>
 
 <header class="site-header">
   <div class="bar">
     <a class="brand" href="#atas">Yoga Dwi Pamungkas</a>
     <nav aria-label="Navigasi halaman">
       <a href="#proyek">Proyek</a>
+      <a href="#sertifikasi">Sertifikasi</a>
       <a href="#pendidikan">Pendidikan</a>
       <a href="#kegiatan">Kegiatan</a>
       <a href="#keahlian">Keahlian</a>
@@ -24,41 +30,39 @@
   </div>
 </header>
 
-<main id="atas">
+<main id="utama">
 
-  <section class="hero">
+  <section class="hero" id="atas">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="status">Terbuka untuk magang dan posisi awal karier, Kota Tangerang</p>
+        <p class="kicker">Lulusan S1 Teknik Informatika</p>
         <h1>Yoga Dwi Pamungkas</h1>
-        <p class="lead">Lulusan S1 Teknik Informatika yang membangun sistem analisis sentimen berbasis web dan terbiasa mengolah data teks.</p>
+        <p class="lead">Saya membangun sistem analisis sentimen berbasis web dan terbiasa mengolah data teks, dari pembersihan data hingga klasifikasi. Saat ini saya terbuka untuk magang dan posisi awal karier di bidang data dan pengembangan perangkat lunak.</p>
         <div class="actions">
-          <a class="btn primary" href="mailto:yogasmr15@gmail.com">Hubungi lewat email</a>
-          <a class="btn" href="https://github.com/Agoy03">GitHub</a>
+          <a class="btn primary" href="mailto:yogasmr15@gmail.com">Hubungi saya</a>
           <a class="btn" href="https://www.linkedin.com/in/yoga-pamungkas-9bb517188">LinkedIn</a>
+          <a class="btn" href="https://github.com/Agoy03">GitHub</a>
         </div>
-        <ul class="quick" aria-label="Ringkasan singkat">
-          <li><b>S1 Teknik Informatika</b><span>Universitas Budi Luhur, IPK 3,66/4,00</span></li>
-          <li><b>Python, PHP, MySQL</b><span>untuk data dan aplikasi web</span></li>
-          <li><b>3 algoritma klasifikasi</b><span>Naive Bayes, SVM, Logistic Regression</span></li>
-        </ul>
       </div>
 
-      <figure class="hero-visual">
-        <div class="sample" aria-label="Contoh kalimat dengan kata yang memengaruhi sentimen">
-          <p class="sample-text">
-            Pelayanannya <mark class="pos">cepat</mark> dan <mark class="pos">ramah</mark>, tetapi aplikasinya sering <mark class="neg">lambat</mark>.
-          </p>
-          <p class="legend"><span class="dot pos"></span>cenderung positif <span class="dot neg"></span>cenderung negatif</p>
-        </div>
-        <figcaption>Ilustrasi: kata-kata seperti inilah yang diperhatikan sistem analisis sentimen saat membaca sebuah teks.</figcaption>
-      </figure>
+      <aside class="profile" aria-label="Profil singkat">
+        <h2>Profil singkat</h2>
+        <dl>
+          <div><dt>Pendidikan</dt><dd>S1 Teknik Informatika, Universitas Budi Luhur</dd></div>
+          <div><dt>IPK</dt><dd>3,66 dari 4,00</dd></div>
+          <div><dt>Peminatan</dt><dd>Cyber Security</dd></div>
+          <div><dt>Fokus</dt><dd>Pengolahan data teks dan pengembangan web</dd></div>
+          <div><dt>Teknologi</dt><dd>Python, PHP, MySQL, Tailwind CSS</dd></div>
+          <div><dt>Lokasi</dt><dd>Kota Tangerang</dd></div>
+        </dl>
+      </aside>
     </div>
   </section>
 
   <section id="proyek" class="block reveal">
     <div class="wrap">
       <div class="section-head">
+        <p class="eyebrow">Proyek utama</p>
         <h2>Sistem Analisis Sentimen dan Text Mining Berbasis Web</h2>
         <p class="meta">Tugas akhir S1 Teknik Informatika, 2026</p>
       </div>
@@ -73,12 +77,12 @@
           <button role="tab" id="t4" aria-selected="false" aria-controls="panel" tabindex="-1">5. Aplikasi web</button>
         </div>
         <div class="panel" id="panel" role="tabpanel" aria-live="polite"></div>
-        <p class="note">Pilih tahap untuk melihat penjelasannya. Contoh kalimat di panel hanya ilustrasi, bukan data proyek.</p>
+        <p class="note">Pilih tahap untuk melihat penjelasannya. Contoh teks di panel hanya ilustrasi, bukan data proyek.</p>
       </div>
 
       <div class="two-col">
         <div>
-          <h3>Tiga algoritma yang diterapkan</h3>
+          <h3>Algoritma yang diterapkan</h3>
           <dl class="algo">
             <dt>Naive Bayes</dt>
             <dd>Menghitung peluang sebuah teks masuk ke suatu kelas dari kemunculan kata-katanya. Sederhana dan cepat untuk data teks.</dd>
@@ -108,35 +112,62 @@
     </div>
   </section>
 
-  <section id="pendidikan" class="block alt reveal">
+  <section id="sertifikasi" class="block alt reveal">
     <div class="wrap">
-      <div class="section-head"><h2>Pendidikan dan sertifikasi</h2></div>
+      <div class="section-head">
+        <p class="eyebrow">Sertifikasi</p>
+        <h2>Pelatihan dan kompetensi</h2>
+      </div>
+      <ul class="cert-list">
+        <li>
+          <div class="cert-main">
+            <h3>Data - AI Agent for Data Analysis</h3>
+            <p>Program IBM SkillsBuild University Education, dihosting oleh Hacktiv8 Indonesia. Program mencakup penyelesaian proyek akhir.</p>
+          </div>
+          <p class="cert-meta">Wave 12, 21 Agustus 2026<br>9 jam pelatihan<br>Terbit 1 September 2026</p>
+        </li>
+        <li>
+          <div class="cert-main">
+            <h3>Certificate of Competency: Basic Computer Algorithm</h3>
+            <p>Fakultas Teknologi Informasi, Universitas Budi Luhur. Kompetensi yang diuji: tipe data dan operasi aritmatika, percabangan, perulangan, array satu dimensi, blok fungsi sederhana, dan membuat program kecil dalam bahasa C untuk menyelesaikan masalah logika sehari-hari.</p>
+          </div>
+          <p class="cert-meta">Januari 2025</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="pendidikan" class="block reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Pendidikan</p>
+        <h2>Universitas Budi Luhur</h2>
+      </div>
       <ol class="timeline">
         <li>
           <time>September 2022</time>
-          <div><h3>Diterima di S1 Teknik Informatika</h3><p>Universitas Budi Luhur, Fakultas Teknologi Informasi.</p></div>
-        </li>
-        <li>
-          <time>Januari 2025</time>
-          <div><h3>Certificate of Competency: Basic Computer Algorithm</h3><p>Fakultas Teknologi Informasi, Universitas Budi Luhur. Kompetensi yang diuji: tipe data dan operasi aritmatika, percabangan, perulangan, array satu dimensi, blok fungsi sederhana, dan membuat program kecil dalam bahasa C untuk menyelesaikan masalah logika sehari-hari.</p></div>
+          <div><h3>Diterima di S1 Teknik Informatika</h3><p>Fakultas Teknologi Informasi.</p></div>
         </li>
         <li>
           <time>14 Agustus 2026</time>
-          <div><h3>Lulus S1 Teknik Informatika, gelar Sarjana Komputer (S.Kom.)</h3><p>IPK 3,66/4,00. Bidang peminatan: Cyber Security.</p></div>
+          <div><h3>Lulus, gelar Sarjana Komputer (S.Kom.)</h3><p>IPK 3,66 dari 4,00. Bidang peminatan: Cyber Security.</p></div>
         </li>
         <li>
           <time>26 Oktober 2026</time>
-          <div><h3>Wisuda</h3><p>Universitas Budi Luhur.</p></div>
+          <div><h3>Wisuda</h3><p>Program Sarjana, Semester Genap 2025/2026.</p></div>
         </li>
       </ol>
     </div>
   </section>
 
-  <section id="kegiatan" class="block reveal">
+  <section id="kegiatan" class="block alt reveal">
     <div class="wrap">
-      <div class="section-head"><h2>Kegiatan</h2></div>
+      <div class="section-head">
+        <p class="eyebrow">Organisasi</p>
+        <h2>Himpunan Mahasiswa Teknik Informatika</h2>
+      </div>
       <article class="entry">
-        <h3>Staf Pendidikan, Himpunan Mahasiswa Teknik Informatika</h3>
+        <h3>Staf Pendidikan</h3>
         <p class="meta">Satu periode kepengurusan</p>
         <ul class="plain">
           <li>Membuat konten tips dan trik serta video pembelajaran dan tutorial.</li>
@@ -147,9 +178,12 @@
     </div>
   </section>
 
-  <section id="keahlian" class="block alt reveal">
+  <section id="keahlian" class="block reveal">
     <div class="wrap">
-      <div class="section-head"><h2>Keahlian</h2></div>
+      <div class="section-head">
+        <p class="eyebrow">Keahlian</p>
+        <h2>Kemampuan teknis dan pendukung</h2>
+      </div>
       <table class="skills">
         <tr><th>Pemrograman</th><td>Python, PHP, C (dasar), SQL</td></tr>
         <tr><th>Data dan machine learning</th><td>Preprocessing teks, TF-IDF, Naive Bayes, SVM, Logistic Regression</td></tr>
